@@ -1,12 +1,12 @@
 # Fake-News-Detection
 Day 1-4 AI/ML project
-#Target: 
+## Target: 
 To predict whether a news article is Fake or Real.
-#Task: 
+## Task: 
 Binary Classification – classifying news into Fake or Real.
-#Features:
+## Features:
 News headline, text content, source, author and keywords.
-#Measure:
+## Measure:
 Accuracy, Precision, Recall and F1-score to check how well the model works.
-#Users: 
+## Users: 
 Readers, journalists and social media platforms use the results to identify fake news.
